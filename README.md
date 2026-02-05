@@ -1,1 +1,2 @@
 "# qayta" 
+"# qayta-cursor" 
